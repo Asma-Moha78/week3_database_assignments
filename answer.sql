@@ -9,6 +9,10 @@ CREATE TABLE student (
 
 /* Question 2: Insert Records into the Student Table */
 
+/* Start Transaction */
+
+START TRANSACTION;
+
 INSERT INTO student (id, fullName, age)
 VALUES
 (1, 'John Doe', 18),
@@ -21,3 +25,13 @@ VALUES
 UPDATE student
 SET age = 20
 WHERE id = 2;
+
+/* Commit Transaction */
+
+COMMIT;
+
+
+/* Question 4: Count Total Students */
+
+SELECT COUNT(*) AS total_students
+FROM student;
